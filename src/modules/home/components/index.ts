@@ -1,0 +1,5 @@
+export { HeroSection }    from "./HeroSection"
+export { AboutSection }   from "./AboutSection"
+export { DomainesSection } from "./DomainesSection"
+export { GalerieSection } from "./GalerieSection"
+export { CtaSection }     from "./CtaSection"

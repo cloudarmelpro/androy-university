@@ -1,0 +1,5 @@
+export { HistoriqueSection }   from "./HistoriqueSection"
+export { ChiffresSection }     from "./ChiffresSection"
+export { PresidentSection }    from "./PresidentSection"
+export { OrganigrammeSection } from "./OrganigrammeSection"
+export { PartenairesSection }  from "./PartenairesSection"

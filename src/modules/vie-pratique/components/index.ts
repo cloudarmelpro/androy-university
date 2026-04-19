@@ -1,0 +1,1 @@
+export { ViePratiqueSection } from "./ViePratiqueSection"
