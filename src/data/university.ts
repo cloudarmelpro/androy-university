@@ -10,7 +10,7 @@ export const university = {
   president: "Dr NOFISOA MAMPITOHY Jonary Tolérant",
   devise: {
     malgache: "Milofo hosoa toñontoño",
-    français: "Apprendre pour réussir",
+    français: "Persévère pour réussir",
   },
   langue: "Français",
   etudiants: 7000,

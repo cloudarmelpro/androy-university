@@ -61,8 +61,8 @@ const infos: ContactInfo[] = [
   {
     icon: Phone,
     label: "Téléphone",
-    lignes: ["+261 20 XX XXX XX", "+261 34 XX XXX XX"],
-    href: "tel:+26120XXXXXXX",
+    lignes: ["+261 38 25 110 48"],
+    href: "tel:+261382511048",
   },
   {
     icon: Clock,
